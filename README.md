@@ -8,7 +8,7 @@
   </a>
 
   <p align="center">
-    Desarrollador Full Stack con 4 años de experiencia construyendo aplicaciones web y móviles de alto rendimiento. Especializado en arquitecturas de microservicios, monolitos y gestión autónoma de infraestructura en la nube.
+    Desarrollador Full Stack con 5 años de experiencia construyendo aplicaciones web y móviles de alto rendimiento. Especializado en arquitecturas de microservicios, monolitos y gestión autónoma de infraestructura en la nube.
   </p>
 
   <!-- Enlaces de contacto -->
