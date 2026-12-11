@@ -29,7 +29,7 @@
 
 ## 🚀 Sobre Mí
 
-- 👨‍💻 **Experiencia:** 4 años en desarrollo web y móvil end-to-end con Next.js, NestJS y Expo.
+- 👨‍💻 **Experiencia:** 5 años en desarrollo web y móvil end-to-end con Next.js, NestJS y Expo.
 - ☁️ **DevOps & Cloud:** Gestión autónoma de infraestructura en AWS, Cloudflare, Contabo y Dokploy.
 - 🎓 **Educación:** Ingeniería en Desarrollo y Gestión de Software por la UTRM (2020 - 2024).
 
